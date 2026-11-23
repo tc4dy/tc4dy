@@ -116,7 +116,7 @@ I’m a 16-year-old cybersecurity tester and software developer; I’m also half
 **BeautifulSource** — A comprehensive guide to open source alternatives for everyday closed-source software.
 
 ## Contact
-### Session Message (https://getsession.org/) ID:
+### Session Message App (https://getsession.org/) ID:
 ```bash
 0578d8873eeb67a0f504752e65f0efabf23debf44d8842077997fadb8700207273
 ```
