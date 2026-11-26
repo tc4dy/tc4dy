@@ -11,6 +11,21 @@ I’m a 16-year-old cybersecurity tester and software developer; I’m also half
 
 [![ironshell-x86](https://img.shields.io/badge/ironshell--x86-42214d?style=for-the-badge&logo=github)](https://github.com/tc4dy/ironshell-x86) [![vynmeta](https://img.shields.io/badge/vynmeta-7f1aa1?style=for-the-badge&logo=github)](https://github.com/tc4dy/vynmeta) [![SimplePot](https://img.shields.io/badge/GodasProject-9876a3?style=for-the-badge&logo=github)](https://github.com/tc4dy/godas) [![Catify](https://img.shields.io/badge/privcrab-270333?style=for-the-badge&logo=github)](https://github.com/tc4dy/privcrab) [![HuntCat](https://img.shields.io/badge/HuntCat-5c2d91?style=for-the-badge&logo=github)](https://github.com/tc4dy/HuntCat)
 
+<details>
+<summary><b>Project descriptions (click to expand)</b></summary>
+
+**ironshell-x86** — A bare-metal x86 shellcode execution and analysis environment written in pure 16-bit Assembly. Runs without an OS, featuring a 2-stage bootloader, a TUI shell, 8 injectable payloads, and a sandbox layer.
+
+**vynmeta** — A local-first CLI privacy tool for inspecting, stripping, and injecting fake metadata (EXIF) in images, PDFs, and videos. Removes GPS tracking and hidden tags.
+
+**Godas** — A high-performance, columnar data analysis library for Go. Offers typed Series, filter expressions, concurrent GroupBy aggregation, and CSV/JSON/Parquet I/O support.
+
+**privcrab** — A Rust-based, Linux-first network privacy CLI toolkit. Handles MAC spoofing, encrypted DNS (DoH/DoT), hostname randomization, and IPv4/IPv6 leak tests; fully local with zero telemetry.
+
+**HuntCat** — An enterprise-grade web crawler and SEO auditor built in Go. Performs fast concurrent scanning with 50+ workers and generates HTML/CSV reports.
+
+</details>
+
 ---
 
 ### My PoC (Proof of Concept) Exploits :s
