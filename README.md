@@ -22,7 +22,7 @@ I’m a 16-year-old cybersecurity tester and software developer; I’m also half
 
 **privcrab** — A Rust-based, Linux-first network privacy CLI toolkit. Handles MAC spoofing, encrypted DNS (DoH/DoT), hostname randomization, and IPv4/IPv6 leak tests; fully local with zero telemetry.
 
-**HuntCat** — An enterprise-grade web crawler and SEO auditor built in Go. Performs fast concurrent scanning with 50+ workers and generates HTML/CSV reports.
+**HuntCat** — An MVP web crawler and SEO auditor built in Go. Performs fast concurrent scanning with 50+ workers and generates HTML/CSV reports.
 
 </details>
 
