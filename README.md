@@ -128,7 +128,7 @@ I’m a 16-year-old cybersecurity tester and software developer; I’m also half
 
 [![BeautifulSource](https://img.shields.io/badge/BeautifulSource-9876a3?style=for-the-badge&logo=buildkite&logoColor=white)](https://beautifulsource.github.io)
 
-**BeautifulSource** — A comprehensive guide to open source alternatives for everyday closed-source software.
+**BeautifulSource** — A comprehensive guide to open source alternatives for everyday closed-source softwares.
 
 ## Contact
 ### Session Message App (https://getsession.org/) ID:
