@@ -64,7 +64,7 @@ I’m a 16-year-old cybersecurity tester and software developer; I’m also half
   <img src="https://img.shields.io/badge/Linux-7f1aa1?style=flat&logo=linux&logoColor=white" alt="Linux" />
   <img src="https://img.shields.io/badge/Fedora-42214d?style=flat&logo=fedora&logoColor=white" alt="Fedora" />
   <img src="https://img.shields.io/badge/Ubuntu-9876a3?style=flat&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Void%20Linux-478061?style=flat&logo=linux&logoColor=white" alt="Void Linux" />
+  <img src="https://img.shields.io/badge/Void%20Linux-7f1aa1?style=flat&logo=linux&logoColor=white" alt="Void Linux" />
   <img src="https://img.shields.io/badge/FreeBSD-270333?style=flat&logo=freebsd&logoColor=white" alt="FreeBSD" />
   <img src="https://img.shields.io/badge/SELinux-7f1aa1?style=flat&logo=selinux&logoColor=white" alt="SELinux" />
   <img src="https://img.shields.io/badge/runit-42214d?style=flat&logo=runit&logoColor=white" alt="runit" />
